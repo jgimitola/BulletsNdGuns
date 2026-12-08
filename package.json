@@ -23,14 +23,17 @@
   "author": "JSJ",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "concurrently": "^10.0.6",
-    "eslint": "^10.14.0",
+    "@types/node": "^24.19.4",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "prettier": "^3.9.10",
-    "railway": "^3.16.0",
+    "prettier": "^3.10.2",
+    "railway": "^3.20.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.72.1",
-    "vitest": "^5.0.5"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }

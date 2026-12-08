@@ -9,11 +9,11 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@better-auth/kysely-adapter": "^1.7.15",
+    "@better-auth/kysely-adapter": "^1.7.30",
     "@bng/shared": "*",
-    "better-auth": "^1.7.15",
+    "better-auth": "^1.7.30",
     "express": "^5.3.0",
-    "kysely": "^0.29.8",
+    "kysely": "^0.29.9",
     "socket.io": "^4.8.4",
     "zod": "^4.6.7"
   },
